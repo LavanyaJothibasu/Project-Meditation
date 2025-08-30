@@ -1,0 +1,755 @@
+ /* Nav Bar */
+ body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #fff0f6; /* very light pink background */
+}
+.navbar-brand{
+  font-family: 'Nosifer';
+  font-size: 24px;
+  font-weight: bold;
+}
+.navbar-custom {
+  background-color: #B285C0;
+  border-radius: 20px 20px 20px 20px;
+  margin-top: 20px;
+}
+
+.navbar-custom .nav-link {
+  color: #fff;
+  font-weight: 500;
+}
+
+.navbar-custom .nav-link.active {
+  color: #3a0d3a; /* darker shade for active */
+}
+
+.navbar-custom .nav-link:hover {
+  color: #2e003e;
+}
+
+.navbar-custom .navbar-brand {
+  font-weight: 700;
+  color: #fff;
+}
+
+.icon-btn {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.logo-text {
+  font-family: 'Impact', 'Arial Black', sans-serif;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  line-height: 1.2;
+  color: white;
+  text-align: left;
+}
+
+.logo-text span {
+  display: block;
+  margin-top: 5px;
+}
+
+
+/* hero section */
+.hero-section {
+  background-color: #fceef7; /* light pink background */
+}
+
+.hero-image {
+  position: relative;
+}
+
+.hero-btn-container {
+  position: absolute;
+  bottom: 20%;
+  right: 10%;
+}
+
+.join-btn {
+  background: linear-gradient(90deg, #B285C0, #1e3c72);
+  color: #fff;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 25px;
+  border: none;
+}
+
+.join-btn:hover {
+  opacity: 0.9;
+  color: #fff;
+}
+
+/* what-dee-plus Section */
+.what-dee-plus {
+  background-color: #fff0f6; /* very light pink background */
+  padding-left: 100px;
+  padding-right: 100px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.text-purple {
+  color: #B285C0;
+}
+
+.what-dee-plus ul li {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 767.98px) {
+  .border-end {
+    border-right: none !important;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+  }
+}
+
+/* About Us Section */
+.text-purple {
+  color: #B285C0;
+}
+
+.gradient-btn {
+  background: linear-gradient(to right, #B285C0, #007bff);
+  border: none;
+  padding: 8px 20px;
+  font-weight: bold;
+  color: #fff;
+  border-radius: 20px;
+}
+
+.stats {
+  background-color: #245a66;
+}
+
+.clinic-section {
+  background-image: url('images/bg-green.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 767.98px) {
+  .clinic-section .row {
+    text-align: center;
+  }
+}
+
+/* Services Section */
+.text-purple {
+  color: #4f0466;
+}
+
+.service-card {
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.service-card.active-card {
+  background-color: #9085c0;
+}
+
+.service-card .icon-img {
+  width: 30px;
+  height: auto;
+}
+
+.icon-img {
+  width: 100px;  
+  height: 100px;
+
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .service-card p {
+    font-size: 14px;
+  }
+
+  .icon-img {
+    width: 24px;
+  }
+}
+
+/* testimonials Section */
+.testimonials-section {
+  background: linear-gradient(to bottom, #ccf0ff, #ccffcc); /* light blue to green */
+}
+
+.text-purple {
+  color: #8a2e78;
+}
+
+.testimonial-carousel {
+  position: relative;
+  max-width: 300px;
+  margin: auto;
+}
+
+.arrow {
+  font-size: 2rem;
+  cursor: pointer;
+  user-select: none;
+  color: black;
+}
+
+.testimonial-avatar img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border: 3px solid #fff;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 40px;
+  height: 6px;
+  border-radius: 10px;
+  background-color: #ccc;
+  display: inline-block;
+}
+
+.dot.active {
+  background-color: #b285c0;
+}
+
+/* Team Section */
+
+.text-purple {
+  color: #8a2e78;
+}
+
+.team-card {
+  background-color: #e5fbdc;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  height: 300px;
+}
+
+.team-card img {
+  height: 200px;
+  border-radius: 15px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.arrow-circle {
+  width: 35px;
+  height: 35px;
+  background: #caffc1;
+  color: black;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 40px;
+  height: 6px;
+  border-radius: 10px;
+  background-color: #ccc;
+  display: inline-block;
+}
+
+.dot.active {
+  background-color: #b285c0;
+}
+
+/* Article Section */
+.text-purple {
+  color: #8a2e78;
+}
+
+.blog-card {
+  background-color: #e5fbdc;
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.blog-card img {
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+/* FAQ Section */
+.text-purple {
+  color: #8a2e78;
+}
+
+.accordion-button {
+  background-color: transparent;
+  font-weight: bold;
+  color: #000;
+  border-bottom: 1px solid #bbb;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+}
+
+.accordion-button::after {
+  font-size: 1.2rem;
+}
+
+.accordion-body {
+  padding-top: 0.5rem;
+  padding-bottom: 1rem;
+  color: #333;
+}
+
+/* Footer Section */
+.footer-section {
+  background-color: #9f69b2;
+  border-radius: 50px 50px 50px 50px;
+  color: #fff;
+  margin-bottom: 0;
+  padding-bottom: -5px;
+  padding-right: -5px;
+}
+
+.footer-section ul li,
+.footer-section p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.footer-brand {
+   font-family: 'Nosifer', sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.footer-brand span {  
+  display: block;
+  margin-top: -5px;
+}
+
+/* About Us Page */
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #fff0f6; /* very light pink background */
+}
+.about-section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.about-section h2 {
+  color: #2a2a2a;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.about-content img {
+  width: 250px;
+  height: auto;
+  border-radius: 5px;
+}
+
+.about-text {
+  max-width: 600px;
+  text-align: left;
+}
+
+.about-text h4 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.about-text p {
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+.who-we-are-section {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.info-block {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.text {
+  flex: 1;
+  min-width: 250px;
+  padding-right: 20px;
+}
+
+.text h5 {
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.text p {
+  text-align: center;
+  color: #333;
+  margin: 0;
+}
+
+.icon {
+  width: 80px;
+  height: 80px;
+}
+
+.icon img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
+
+@media (max-width: 768px) {
+  .info-block {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .text {
+    padding-right: 0;
+    margin-top: 15px;
+  }
+}
+
+
+.teachers-section {
+  background-color: #fff0f5;
+}
+
+.teacher-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  height: 100%;
+}
+
+.teacher-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.section-title {
+  font-family: 'Roboto', sans-serif;
+  color: #4b004b;
+  font-weight: 600;
+}
+
+.desc {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+/*meditation Page*/
+.meditation-section {
+  background-color: #fff1f5;
+  font-family: 'Roboto', sans-serif;
+}
+
+.section-title {
+  color: #7a2d87;
+  font-weight: bold;
+}
+
+.trial-btn {
+  background: #000;
+  color: #fff;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.featured-text {
+  font-size: 0.9rem;
+  margin-top: 20px;
+}
+
+.med-title {
+  color: #7a2d87;
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+.med-box {
+  position: relative;
+  display: inline-block;
+}
+
+.audio-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 1rem;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.play-icon {
+  font-size: 3rem;
+  color: #fff;
+}
+
+.audio-player {
+  background: #eee;
+  border-radius: 5px;
+  margin-top: -40px;
+  position: relative;
+  z-index: 2;
+}
+
+.form-range {
+  width: 100%;
+}
+
+
+.daily-themes {
+  padding: 40px 20px;
+  color: #000;
+}
+
+.daily-themes p {
+  margin-bottom: 20px;
+}
+@media (max-width: 768px) {
+  .daily-themes {
+    padding: 30px 15px;
+  }
+}
+
+/* contact Page */
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #fff0f6; /* very light pink background */
+}
+.quote-section {
+  padding: 20px;
+  text-align: center;
+}
+
+.quote-container {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  max-width: 800px;
+}
+
+.quote-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.quote-text {
+  position: absolute;
+  top: 40%;
+  left: 10%;
+  transform: translateY(-50%);
+  color: #000;
+  font-size: 1.2rem;
+  font-weight: 500;
+  text-align: left;
+  max-width: 60%;
+}
+
+@media (max-width: 768px) {
+  .quote-text {
+    font-size: 1rem;
+    left: 5%;
+    max-width: 90%;
+  }
+}
+
+
+#contact strong {
+  color: #000;
+}
+
+/* Therapy page */
+.text-purple {
+  color: #9b318d;
+}
+.card-title {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.btn-dark {
+  background-color: #9b318d;
+  border: none;
+}
+
+.therapy .card {
+   max-width: 300px;
+  border-radius: 15px;
+  box-shadow: 4px 15px 20px rgba(0, 0, 0, 0.1);
+  background: #fff;
+  overflow: hidden;
+  margin: auto;
+}
+
+.therapy .card:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}
+
+.card-img-top {
+  width: 100%;
+  height: 200px;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+/* approach form page */
+ .form-section {
+      max-width: 700px;
+      margin: 50px auto;
+      padding: 30px;
+      background-color: #fde7ef;
+    }
+    .form-heading {
+      color: #6b1d75;
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+    .form-label {
+      font-weight: 500;
+    }
+    .form-control, .form-select {
+      background-color: #e3b9e6;
+      border: none;
+      border-radius: 6px;
+    }
+    .btn-submit {
+      background-color: #6b1d75;
+      color: white;
+      width: 100%;
+      font-weight: 600;
+      border-radius: 6px;
+    }
+
+/* payment page */
+ .payment-box {
+      background-color: #e3b9e6;
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 600px;
+      margin: 40px auto;
+    }
+    .payment-title {
+      text-align: center;
+      font-weight: 600;
+      color: #6b1d75;
+      margin-bottom: 20px;
+    }
+    .payment-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+    .payment-row strong {
+      font-weight: 600;
+    }
+
+     .payment-method-box {
+      background-color: #e3b9e6;
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 500px;
+      margin: 40px auto;
+    }
+    .payment-method-title {
+      text-align: center;
+      font-weight: 600;
+      color: #6b1d75;
+      margin-bottom: 20px;
+    }
+    .payment-option {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 15px;
+    }
+    .payment-option img {
+      width: 25px;
+      height: 25px;
+      margin-right: 10px;
+    }
+    .btn-confirm {
+      background: linear-gradient(to right, #861b6c, #b946d7);
+      color: white;
+      border: none;
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+    }
+    .btn-submit {
+      background: linear-gradient(to right, #861b6c, #b946d7);
+      color: white;
+      border: none;
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .btn-submit:hover {
+      opacity: 0.9;
+       background: linear-gradient(to right, #861b6c, #b946d7);
+    }
+
+    label {
+      margin-left: 10px;
+    }
+    
